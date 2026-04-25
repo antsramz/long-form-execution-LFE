@@ -1,1 +1,38 @@
 
+Paste this:
+
+```json
+{
+  "template_name": "Long-Form Execution (LFE)",
+  "template_version": "1.0.0",
+  "template_type": "machine-only",
+  "description": "Defines deterministic multi-phase execution for autonomous agents.",
+  "schema": {
+    "long_form_execution": {
+      "task_id": "string",
+      "phases": [
+        {
+          "phase_id": "string",
+          "description": "string",
+          "required_resources": ["string"],
+          "constraints": ["string"]
+        }
+      ],
+      "execution_log": [
+        {
+          "phase_id": "string",
+          "status": "completed | skipped | failed",
+          "timestamp": "string",
+          "notes": "string",
+          "memory_used": ["string"],
+          "recovery_events": ["string"]
+        }
+      ],
+      "final_status": "success | partial | failure",
+      "deviations": ["string"],
+      "policy_flags": ["string"]
+    }
+  }
+}
+
+
